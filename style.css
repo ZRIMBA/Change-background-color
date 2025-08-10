@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100%;
+}
+.template{
+    display: grid;
+    grid-template-rows: auto 430px;
+}
+.template header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+header h1{
+    width: 100%;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease;
+}
+header .translate{
+    width: 45px;
+    height: 45px;
+    background-color: #333;
+    border: none;
+    color: white;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 0 5px black;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+main p{
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000000;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 16px 16px 0 0;
+    border: 2px solid black;
+    border-bottom: none;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main button{
+    text-transform: capitalize;
+    font-size: 1rem;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+main button:nth-child(1){
+    border-radius: 20px 0 0 20px;
+}
+main button:nth-child(2){
+    border-radius: 0 20px 20px 0;
+    border-left: none;
+}
+.CustomAlert{
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    background-color: #333333c1;
+    height: 100vh;
+    width: 100%;
+    display: none;
+}
+.alert{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+    font-size: 1.2rem;
+    font-weight: 200;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 25px 70px;
+    box-shadow: 0 0 5px black;
+    border-radius: 6px;
+}
+
+.alert #OK{
+    background-color: #333;
+    border: none;
+    width: 40px;
+    height: 40px;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 0 3px black;
+    cursor: pointer;
+}
